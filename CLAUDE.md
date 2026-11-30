@@ -4,6 +4,12 @@
 > Explica **o que é o portal, como atualizar os números, como gerenciar clientes e logins,
 > e como publicar com segurança**. Serve para a pessoa responsável e para o Claude dela.
 
+> **⚠️ Desde 30/11/2026, o `index.html` é o portal v2: não tem dado nem senha no arquivo.**
+> Os dados, os clientes e os logins ficam no Firestore e são administrados pela **Central → Portais de clientes**
+> (atualização mensal pela aba "Atualizar mês"). As seções 3 a 6 abaixo descrevem o modelo antigo e ficam só como
+> histórico. **Não volte a colar `CLIENTS_DB` ou `USERS` no arquivo.** O `v2.html` agora só redireciona para a raiz.
+> Para voltar ao modelo antigo: `git revert` do commit da virada (o portal antigo, com os dados, está no histórico do Git).
+
 ---
 
 ## 1. O que é / onde fica
