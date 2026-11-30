@@ -103,3 +103,5 @@ acessos são administrados pela **Central → Portais de clientes**. Detalhes em
   `v2.html`.
 - Na virada, o `v2.html` passa a ser o `index.html`. A partir daí, as seções 3 a 5 deste runbook (dados no
   arquivo) deixam de valer: os dados passam a entrar pela Central.
+- **Atualização mensal no v2:** Central → Portais de clientes → **Atualizar mês**. Solte a planilha de alimentação
+  do cliente, confira os meses novos e alterados e grave.
