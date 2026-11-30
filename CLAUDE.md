@@ -89,3 +89,17 @@ GitHub Desktop → resumo curto → **Commit** → **Push**. O Netlify republica
 
 > Regra de ouro: é um portal que o **cliente** vê. Número errado publicado é visível na hora — na dúvida,
 > conferir antes de dar push.
+
+---
+
+## 9. v2 — dados no Firestore (em paralelo ao index.html)
+
+O `v2.html` é o mesmo portal com uma diferença: **não tem dado nem senha no arquivo**. O login é pelo Firebase,
+e cada cliente recebe só o documento dele (`portais/enerbrax/clientes/{cliente}`). Os dados, os clientes e os
+acessos são administrados pela **Central → Portais de clientes**. Detalhes em
+`central-c102/_docs/PORTAIS_V2.md`.
+
+- Até a virada, o `index.html` continua sendo o portal no ar. Mudança de layout feita nele precisa ser repetida no
+  `v2.html`.
+- Na virada, o `v2.html` passa a ser o `index.html`. A partir daí, as seções 3 a 5 deste runbook (dados no
+  arquivo) deixam de valer: os dados passam a entrar pela Central.
